@@ -10,6 +10,8 @@ export interface Tarea {
 
     fechaCompletado: string
 
+    estado: string
+
     numeroMemo: string
 
     solicitante: string
